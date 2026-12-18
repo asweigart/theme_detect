@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theme_detect"
+version = "0.1.0"
+description = "Detect whether the OS is set to light mode or dark mode (Windows, macOS, Linux)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Al Sweigart", email = "al@inventwithpython.com" }]
+keywords = ["dark mode", "light mode", "theme", "appearance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+]
+
+[project.scripts]
+theme_detect = "theme_detect:main"
+
+[tool.setuptools.package-data]
+theme_detect = ["py.typed"]
